@@ -1,6 +1,6 @@
 Package: pulseResearch
 Title: Research tools for Pulse data
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: 
     person("Tim", "Eeftink", email = "tim.eeftink@timformatie.nl", role = c("aut", "cre"))
 Description: Provides tools for working with Pulse research data.
@@ -13,4 +13,4 @@ Imports:
   readxl
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.1.2

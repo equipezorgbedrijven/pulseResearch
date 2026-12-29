@@ -4,7 +4,9 @@ export(cloud_read)
 export(get_token)
 import(data.table)
 importFrom(googleAuthR,gar_auth)
-importFrom(googleCloudStorageR,gcs_get_object)
-importFrom(googleCloudStorageR,gcs_list_objects)
+importFrom(googleCloudStorageR,
+  gcs_get_object,
+  gcs_list_objects
+)
 importFrom(httr,content)
 importFrom(readxl,read_excel)
